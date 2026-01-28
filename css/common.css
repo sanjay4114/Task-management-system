@@ -1,0 +1,23 @@
+/* ===== Global Styles ===== */
+:root {
+    --primary-gradient: linear-gradient(135deg, #4e73df, #1cc88a);
+    --text-dark: #333;
+    --card-bg: rgba(255, 255, 255, 0.95);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Global body style */
+body {
+    min-height: 100vh;
+    background: var(--primary-gradient);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

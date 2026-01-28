@@ -1,0 +1,138 @@
+/* ===== BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== FORM CONTAINER ===== */
+.form-container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    color: white;
+    font-size: 34px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ===== FORM CARD ===== */
+.form-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    animation: fadeUp 0.8s ease;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== INPUT GROUP ===== */
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Focus effect */
+input:focus {
+    border-color: #1cc88a;
+    box-shadow: 0 0 0 3px rgba(28, 200, 138, 0.25);
+}
+
+/* ===== BUTTONS ===== */
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Common button style */
+.btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s ease;
+}
+
+/* Add Teacher Button */
+.add-btn {
+    background: #4e73df;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #2e59d9;
+    transform: translateY(-3px);
+}
+
+/* Back Button */
+.back-btn {
+    background: #1cc88a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-btn:hover {
+    background: #17a673;
+    transform: translateY(-3px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .btn-group {
+        flex-direction: column;
+    }
+}

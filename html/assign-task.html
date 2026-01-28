@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assign Task | Task Manager</title>
+
+    <link rel="stylesheet" href="../css/assign-task.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <!-- Title -->
+    <h1>Assign Task</h1>
+    <p class="subtitle">Assign tasks to students under teacher supervision</p>
+
+    <!-- Form Card -->
+    <div class="form-card">
+        <form action="#" method="post">
+
+            <!-- Student -->
+            <div class="input-group">
+                <label>Select Student</label>
+                <select name="student" required>
+                    <option value="">-- Select Student --</option>
+                    <option value="1">Student 1</option>
+                    <option value="2">Student 2</option>
+                </select>
+            </div>
+
+            <!-- Teacher -->
+            <div class="input-group">
+                <label>Select Teacher</label>
+                <select name="teacher" required>
+                    <option value="">-- Select Teacher --</option>
+                    <option value="1">Teacher 1</option>
+                    <option value="2">Teacher 2</option>
+                </select>
+            </div>
+
+            <!-- Task Title -->
+            <div class="input-group">
+                <label>Task Title</label>
+                <input type="text" name="title" placeholder="Enter task title" required>
+            </div>
+
+            <!-- Description -->
+            <div class="input-group">
+                <label>Description</label>
+                <textarea name="description" rows="4"
+                          placeholder="Enter task details..." required></textarea>
+            </div>
+
+            <!-- Date -->
+            <div class="input-group">
+                <label>Task Date</label>
+                <input type="date" name="task_date" required>
+            </div>
+
+            <!-- Buttons -->
+            <div class="btn-group">
+                <button type="submit" class="btn assign-btn">
+                    <i class="fas fa-paper-plane"></i> Assign Task
+                </button>
+
+                <a href="admin-dashboard.html" class="btn back-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
+

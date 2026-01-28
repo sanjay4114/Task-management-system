@@ -1,0 +1,87 @@
+/* ===== PAGE BACKGROUND ===== */
+body {
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ===== PAGE TITLE ===== */
+h1 {
+    color: white;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* ===== FORM CARD ===== */
+table {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* ===== TABLE CELLS ===== */
+td {
+    padding: 10px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* ===== INPUTS, SELECTS, TEXTAREA ===== */
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 260px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: Arial, sans-serif;
+}
+
+/* Disabled field */
+input[disabled] {
+    background-color: #f1f1f1;
+}
+
+/* Textarea resize off */
+textarea {
+    resize: none;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    width: 140px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background-color: #4e73df;
+    color: white;
+}
+
+/* Update hover */
+button:hover {
+    background-color: #375ad3;
+}
+
+/* Cancel button */
+a button[type="button"] {
+    background-color: #6c757d;
+}
+
+a button[type="button"]:hover {
+    background-color: #5a6268;
+}
+
+/* Back to Dashboard button */
+a[href*="dashboard"] button {
+    background-color: #1cc88a;
+}
+
+a[href*="dashboard"] button:hover {
+    background-color: #17a673;
+}

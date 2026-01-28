@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Students | Task Manager</title>
+
+    <link rel="stylesheet" href="../css/view-students.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="page-container">
+
+    <!-- Title -->
+    <h1>View Students</h1>
+    <p class="subtitle">List of all registered students</p>
+
+    <!-- Table Card -->
+    <div class="table-card">
+
+        <!-- Top Actions -->
+        <div class="table-actions">
+            <input type="text" placeholder="Search student..." class="search-box">
+
+            <div class="btn-group">
+                <button class="btn update-btn">
+                    <i class="fas fa-edit"></i> Update
+                </button>
+
+                <button class="btn delete-btn">
+                    <i class="fas fa-trash"></i> Delete
+                </button>
+
+                <button class="btn refresh-btn">
+                    <i class="fas fa-rotate"></i> Refresh
+                </button>
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Mobile</th>
+                        <th>DOB</th>
+                        <th>Course</th>
+                        <th>Address</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Example empty rows -->
+                    <tr>
+                        <td>1</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                        <td>---</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Back Button -->
+    <a href="admin-dashboard.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

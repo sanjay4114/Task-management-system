@@ -1,0 +1,160 @@
+/* ===== BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* ===== PAGE CONTAINER ===== */
+.page-container {
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    color: white;
+    font-size: 34px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* ===== TABLE CARD ===== */
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* ===== ACTION BAR ===== */
+.table-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Search */
+.search-box {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 220px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-box:focus {
+    border-color: #1cc88a;
+    box-shadow: 0 0 0 3px rgba(28,200,138,0.25);
+}
+
+/* Buttons */
+.btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    color: white;
+}
+
+/* Update */
+.update-btn {
+    background: #4e73df;
+}
+
+.update-btn:hover {
+    background: #2e59d9;
+}
+
+/* Delete */
+.delete-btn {
+    background: #e74c3c;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+}
+
+/* Refresh */
+.refresh-btn {
+    background: #1cc88a;
+}
+
+.refresh-btn:hover {
+    background: #17a673;
+}
+
+/* ===== TABLE ===== */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+/* Header */
+thead th {
+    background: #4e73df;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    position: sticky;
+    top: 0;
+}
+
+/* Rows */
+tbody td {
+    padding: 12px;
+    font-size: 13px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background: #f4f8ff;
+}
+
+/* ===== BACK BUTTON ===== */
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: rgba(255,255,255,0.35);
+}

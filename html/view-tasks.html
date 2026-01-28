@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Tasks | Task Manager</title>
+
+    <link rel="stylesheet" href="../css/view-tasks.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="page-container">
+
+    <!-- Title -->
+    <h1>View Tasks</h1>
+    <p class="subtitle">Track and manage assigned tasks</p>
+
+    <!-- Table Card -->
+    <div class="table-card">
+
+        <!-- Action Bar -->
+        <div class="table-actions">
+            <input type="text" placeholder="Search task..." class="search-box">
+
+            <div class="btn-group">
+                <button class="btn refresh-btn">
+                    <i class="fas fa-rotate"></i> Refresh
+                </button>
+
+                <button class="btn update-btn">
+                    <i class="fas fa-edit"></i> Update
+                </button>
+
+                <button class="btn delete-btn">
+                    <i class="fas fa-trash"></i> Delete
+                </button>
+
+                <button class="btn complete-btn">
+                    <i class="fas fa-check-circle"></i> Complete
+                </button>
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Student</th>
+                        <th>Teacher</th>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Example Rows -->
+                    <tr>
+                        <td>1</td>
+                        <td>Student A</td>
+                        <td>Teacher X</td>
+                        <td>Project Report</td>
+                        <td>Submit report before deadline</td>
+                        <td>2026-02-10</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Student B</td>
+                        <td>Teacher Y</td>
+                        <td>Homework</td>
+                        <td>Complete chapter exercises</td>
+                        <td>2026-02-12</td>
+                        <td><span class="status completed">Completed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- Back Button -->
+    <a href="admin-dashboard.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

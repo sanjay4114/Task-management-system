@@ -1,0 +1,89 @@
+/* Container alignment */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.card {
+    background: var(--card-bg);
+    padding: 40px 35px;
+    width: 360px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeSlide 0.8s ease;
+}
+
+/* Animation */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Title */
+h1 {
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* Buttons */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #f8f9fc;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.login-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Role colors */
+.teacher:hover {
+    background: #4e73df;
+    color: #fff;
+}
+
+.admin:hover {
+    background: #e74a3b;
+    color: #fff;
+}
+
+.student:hover {
+    background: #1cc88a;
+    color: #fff;
+}
+
+/* Icons */
+.login-btn i {
+    font-size: 18px;
+}

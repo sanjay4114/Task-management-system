@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Task</title>
+    <link rel="stylesheet" href="../css/update-task.css">
+</head>
+<body>
+
+<center>
+    <h1>Update Task</h1>
+</center>
+
+<hr>
+
+<center>
+    <form action="#" method="post">
+
+        <!-- Hidden Task ID (important for update) -->
+        <input type="hidden" name="task_id" value="">
+
+        <table cellpadding="10">
+
+            <tr>
+                <td><b>Task ID</b></td>
+                <td>:</td>
+                <td>
+                    <input type="text" name="task_id_display" size="30" disabled>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Student</b></td>
+                <td>:</td>
+                <td>
+                    <select name="student">
+                        <option value="">-- Select Student --</option>
+                        <option value="1">Student 1</option>
+                        <option value="2">Student 2</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Teacher</b></td>
+                <td>:</td>
+                <td>
+                    <select name="teacher">
+                        <option value="">-- Select Teacher --</option>
+                        <option value="1">Teacher 1</option>
+                        <option value="2">Teacher 2</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Title</b></td>
+                <td>:</td>
+                <td>
+                    <input type="text" name="title" size="30">
+                </td>
+            </tr>
+
+            <tr>
+                <td valign="top"><b>Description</b></td>
+                <td valign="top">:</td>
+                <td>
+                    <textarea name="description" rows="4" cols="32"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Date</b></td>
+                <td>:</td>
+                <td>
+                    <input type="date" name="date">
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Status</b></td>
+                <td>:</td>
+                <td>
+                    <select name="status">
+                        <option value="Pending">Pending</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </td>
+            </tr>
+
+        </table>
+
+        <br>
+
+        <button type="submit"><b>Update</b></button>
+        &nbsp;&nbsp;
+        <a href="view-tasks.html">
+            <button type="button">Cancel</button>
+        </a>
+
+    </form>
+</center>
+
+<br>
+
+<center>
+    <a href="admin-dashboard.html">
+        <button>Back to Dashboard</button>
+    </a>
+</center>
+
+</body>
+</html>

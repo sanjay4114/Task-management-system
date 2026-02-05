@@ -6,6 +6,7 @@
     justify-content: center;
     align-items: center;
     padding: 20px;
+    box-sizing: border-box;
 }
 
 /* Login card */
@@ -24,12 +25,9 @@
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Card hover (very subtle) */
+/* Card hover */
 .login-card:hover {
     transform: translateY(-2px);
-    box-shadow:
-        0 26px 50px rgba(0,0,0,0.3),
-        inset 0 1px 0 rgba(255,255,255,0.6);
 }
 
 /* Animation */
@@ -46,10 +44,9 @@
 
 /* Title */
 h1 {
-    font-size: 28px;
+    font-size: clamp(24px, 4vw, 28px); /* responsive font */
     color: var(--text-dark);
     margin-bottom: 6px;
-    letter-spacing: 0.3px;
 }
 
 .subtitle {
@@ -71,8 +68,6 @@ h1 {
     left: 14px;
     transform: translateY(-50%);
     color: #888;
-    font-size: 15px;
-    transition: color 0.3s ease;
 }
 
 /* Inputs */
@@ -93,12 +88,6 @@ h1 {
     box-shadow: 0 0 0 3px rgba(28,200,138,0.22);
 }
 
-/* Icon color on focus */
-.input-group input:focus + i,
-.input-group:focus-within i {
-    color: #1cc88a;
-}
-
 /* Button */
 button {
     width: 100%;
@@ -114,51 +103,32 @@ button {
     transition: all 0.3s ease;
 }
 
-/* Hover */
 button:hover {
     transform: translateY(-3px);
-    box-shadow: 0 12px 24px rgba(28,200,138,0.45);
 }
 
-/* Active (click) */
-button:active {
-    transform: translateY(0);
-    box-shadow: 0 6px 12px rgba(28,200,138,0.35);
-}
+/* ================= RESPONSIVE ================= */
 
-/* Loading state (optional JS hook) */
-button.loading {
-    pointer-events: none;
-    opacity: 0.8;
-    position: relative;
-}
-
-button.loading::after {
-    content: "";
-    width: 18px;
-    height: 18px;
-    border: 2px solid rgba(255,255,255,0.6);
-    border-top-color: white;
-    border-radius: 50%;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    animation: spin 0.8s linear infinite;
-}
-
-/* Spinner */
-@keyframes spin {
-    to { transform: rotate(360deg) translate(-50%, -50%); }
-}
-
-/* Mobile refinement */
-@media (max-width: 420px) {
+/* Tablets */
+@media (max-width: 768px) {
     .login-card {
-        padding: 34px 26px;
+        max-width: 90%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 420px) {
+
+    .login-card {
+        padding: 30px 22px;
     }
 
-    h1 {
-        font-size: 24px;
+    .subtitle {
+        margin-bottom: 22px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 12px;
     }
 }

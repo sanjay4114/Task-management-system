@@ -1,72 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Student Dashboard</title>
-    <link rel="stylesheet" href="../css/student-dashboard.css">
+<meta charset="UTF-8">
+
+<!-- VERY IMPORTANT FOR MOBILE -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="../css/student-dashboard.css">
 </head>
+
 <body>
 
-<!-- ===== HEADER ===== -->
-<center>
-    <h1>Student Dashboard</h1>
-</center>
+<div class="page">
 
-<hr>
+    <!-- HEADER -->
+    <header class="header">
+        <h1>Student Dashboard</h1>
 
-<!-- ===== TASK TABLE ===== -->
-<center>
-    <table border="1" width="80%" cellpadding="10" cellspacing="0">
-        <tr>
-            <th>ID</th>
-            <th>Title</th>
-            <th>Date</th>
-            <th>Status</th>
-        </tr>
+        <button class="logout"
+                onclick="window.location.href='login type.html'">
+            Logout
+        </button>
+    </header>
 
-        <!-- Sample row (later filled from database) -->
-        <tr>
-            <td>1</td>
-            <td>Complete Assignment</td>
-            <td>2026-01-10</td>
-            <td>Pending</td>
-        </tr>
+    <!-- TASK TABLE -->
+    <div class="table-container">
 
-        <!-- Empty rows just for UI look -->
-        <tr>
-            <td>&nbsp;</td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>&nbsp;</td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-    </table>
-</center>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Upload File</th>
+                    <th>Comment</th>
+                </tr>
+            </thead>
 
-<br><br>
+            <tbody>
 
-<!-- ===== UPDATE BUTTON ===== -->
-<center>
-    <a href="update-task-student.html">
-        <button>Update</button>
-    </a>
-</center>
+                <tr>
+                    <td>1</td>
+                    <td>Complete Assignment</td>
+                    <td>2026-01-10</td>
 
-<br><br>
+                    <td>
+                        <select class="status-select">
+                            <option value="pending" selected>Pending</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </td>
 
-<hr>
+                    <td>
+                        <input type="file">
+                    </td>
 
-<!-- ===== FOOTER ===== -->
-<center>
-<button type="button" onclick="window.location.href='login type.html'">
-    Logout
-</button>
-</center>
+                    <td>
+                        <input type="text" placeholder="Add comment...">
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+<!-- ACTION BUTTON -->
+<div class="actions">
+    <button class="update">Update Tasks</button>
+</div>
+
+
+<script>
+
+document.querySelectorAll(".status-select").forEach(select => {
+
+    function updateColor() {
+        if(select.value === "completed") {
+            select.style.background = "#d4edda";
+        } else {
+            select.style.background = "#fff3cd";
+        }
+    }
+
+    select.addEventListener("change", updateColor);
+
+    updateColor();
+});
+
+</script>
 
 </body>
 </html>

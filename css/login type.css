@@ -1,16 +1,20 @@
 /* Container alignment */
 .container {
     width: 100%;
+    min-height: 100vh;        /* full screen height */
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;            /* mobile spacing */
+    box-sizing: border-box;
 }
 
 /* Card */
 .card {
     background: var(--card-bg);
     padding: 40px 35px;
-    width: 360px;
+    width: 100%;
+    max-width: 360px;        /* responsive instead of fixed width */
     border-radius: 14px;
     text-align: center;
     box-shadow: 0 20px 40px rgba(0,0,0,0.2);
@@ -86,4 +90,35 @@ h1 {
 /* Icons */
 .login-btn i {
     font-size: 18px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    .card {
+        max-width: 90%;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+    .card {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .login-btn {
+        font-size: 14px;
+        padding: 12px;
+    }
 }
